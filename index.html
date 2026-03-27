@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal - Caderneta App</title>
+    <style>
+        :root {
+            --primary: #1a73e8;
+            --surface: #f8f9fa;
+            --text: #202124;
+            --text-light: #5f6368;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--surface);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h1 { color: var(--primary); margin-top: 0; }
+        h2 { border-bottom: 1px solid #eee; padding-bottom: 8px; margin-top: 32px; }
+        .tabs {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 32px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 16px;
+        }
+        .tab-btn {
+            background: none;
+            border: none;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-light);
+            cursor: pointer;
+            padding: 8px 16px;
+            border-radius: 8px;
+            transition: all 0.2s;
+        }
+        .tab-btn:hover { background: #f1f3f4; }
+        .tab-btn.active {
+            color: white;
+            background: var(--primary);
+        }
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+        @media (max-width: 600px) {
+            .container { margin: 16px; padding: 24px; }
+            .tabs { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showTab('privacy')">Política de Privacidade</button>
+        <button class="tab-btn" onclick="showTab('terms')">Termos de Uso</button>
+    </div>
+
+    <div id="privacy" class="content-section active">
+        <h1>Política de Privacidade</h1>
+        <p>Última atualização: Março de 2026</p>
+        
+        <p>A sua privacidade é importante para nós. Esta Política explica como o aplicativo <strong>Caderneta</strong> coleta, usa e protege suas informações.</p>
+
+        <h2>1. Dados Coletados</h2>
+        <p>Como o Caderneta é um aplicativo de gestão financeira para lojistas, nós coletamos dois tipos de dados:</p>
+        <ul>
+            <li><strong>Dados do Lojista:</strong> E-mail, nome e informações de autenticação utilizadas para criar a conta da loja.</li>
+            <li><strong>Dados Inseridos pelo Lojista:</strong> Nomes de clientes, telefones, histórico de transações, propostas de acordos e imagens de assinaturas/comprovantes. O lojista é o controlador destes dados e deve garantir que possui o consentimento de seus clientes para registrá-los no aplicativo.</li>
+        </ul>
+
+        <h2>2. Serviços de Terceiros e Nuvem</h2>
+        <p>O aplicativo utiliza infraestrutura de nuvem segura para garantir que seus dados não sejam perdidos. Utilizamos os seguintes serviços de terceiros:</p>
+        <ul>
+            <li><strong>Google Firebase:</strong> Usado para autenticação de usuários, banco de dados em tempo real (Firestore) e armazenamento seguro de imagens de comprovantes/assinaturas (Cloud Storage).</li>
+            <li><strong>Google AdMob:</strong> O aplicativo exibe anúncios fornecidos pelo Google. O AdMob pode utilizar identificadores de publicidade do seu dispositivo (como o Google Advertising ID) e cookies para exibir anúncios personalizados baseados em seus interesses.</li>
+        </ul>
+
+        <h2>3. Uso das Informações</h2>
+        <p>As informações coletadas são usadas exclusivamente para prover a funcionalidade do aplicativo (como sincronização de vendas, extratos e centro de disputas) e para exibir anúncios relevantes através da rede do Google. Nós não vendemos seus dados, nem os dados dos seus clientes, para terceiros.</p>
+
+        <h2>4. Exclusão de Dados</h2>
+        <p>Você tem o direito de solicitar a exclusão da sua conta e de todos os dados da sua loja armazenados em nossos servidores a qualquer momento, acessando as configurações do aplicativo ou entrando em contato com o suporte.</p>
+    </div>
+
+    <div id="terms" class="content-section">
+        <h1>Termos de Uso</h1>
+        <p>Última atualização: Março de 2026</p>
+
+        <p>Ao criar uma conta e utilizar o aplicativo <strong>Caderneta</strong>, você concorda com os termos descritos abaixo.</p>
+
+        <h2>1. Natureza do Serviço</h2>
+        <p>O Caderneta é uma ferramenta tecnológica (software) de registro e gestão de vendas fiado. <strong>Nós não somos uma instituição financeira, banco ou intermediadora de pagamentos.</strong> O aplicativo serve apenas como um "caderno digital" avançado para facilitar o seu controle de caixa.</p>
+
+        <h2>2. Isenção de Responsabilidade sobre Dívidas</h2>
+        <p>O Lojista entende e concorda que a responsabilidade por conceder crédito (vender fiado), gerenciar limites e realizar as cobranças é <strong>exclusivamente do Lojista</strong>. O aplicativo Caderneta:</p>
+        <ul>
+            <li>Não garante o pagamento das dívidas registradas no aplicativo.</li>
+            <li>Não realiza cobranças judiciais ou extrajudiciais em nome do lojista.</li>
+            <li>Não se responsabiliza por eventuais calotes, inadimplência ou perdas financeiras decorrentes do uso da plataforma.</li>
+            <li>Oferece ferramentas (como o Centro de Disputas e Assinatura Digital) apenas para organização e prova mútua entre lojista e cliente, sem garantia de validade como título executivo extrajudicial, cabendo ao lojista buscar orientação legal caso deseje judicializar uma cobrança.</li>
+        </ul>
+
+        <h2>3. Responsabilidade pelos Dados Inseridos</h2>
+        <p>O lojista é inteiramente responsável pela veracidade dos dados inseridos no aplicativo, incluindo o lançamento de vendas, estornos e acordos. É proibido o uso do aplicativo para registrar transações ilegais, agiotagem ou atividades não conformes com a legislação local.</p>
+
+        <h2>4. Disponibilidade e Publicidade</h2>
+        <p>O aplicativo é fornecido "no estado em que se encontra". Embora utilizemos infraestrutura de ponta (Google Cloud), não garantimos que o serviço estará livre de interrupções 100% do tempo. Além disso, o lojista concorda com a exibição de anúncios (Google AdMob) na interface do aplicativo como forma de viabilizar a oferta do serviço.</p>
+    </div>
+</div>
+
+<script>
+    function showTab(tabId) {
+        document.querySelectorAll('.content-section').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+        
+        document.getElementById(tabId).classList.add('active');
+        event.currentTarget.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
